@@ -1,0 +1,6 @@
+{
+  "name": "Project Athletica",
+  "description": "Offline-first personal fitness and RPG progression tracker for home athletic training, strength, cardio, mobility, and posture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
